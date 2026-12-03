@@ -96,6 +96,47 @@ O TaskFlow faz parte do meu processo de desenvolvimento de competências em prog
 
 ## Autor
 
+## Instalação e execução
+
+### Requisitos
+
+- PHP 8.4 ou superior.
+- Extensão PDO SQLite habilitada no PHP.
+- Git instalado.
+
+### 1. Clonar o repositório
+
+```bash
+git clone https://github.com/lopesmtt/taskflow.git
+cd taskflow
+```
+
+### 2. Preparar o banco de dados
+
+Crie a pasta `database` na raiz do projeto, caso ainda não exista.
+
+Execute o inicializador:
+
+```bash
+php php/inicializar_banco.php
+```
+
+O script cria as tabelas necessárias no banco SQLite sem apagar tabelas ou registros existentes.
+
+### 3. Iniciar o servidor local
+
+```bash
+php -S localhost:8000
+```
+
+Acesse no navegador:
+
+http://localhost:8000
+
+### Observação
+
+O banco de dados SQLite não é disponibilizado no repositório. Cada instalação deve inicializar seu próprio banco utilizando o script fornecido.
+
 **lopesmtt**
 
 GitHub: https://github.com/lopesmtt
