@@ -1,0 +1,25 @@
+# Banco de dados local
+*.sqlite
+*.sqlite3
+*.db
+
+# Arquivos temporários
+*.log
+*.tmp
+
+# Configurações locais
+.env
+.env.*
+
+# Dependências
+/vendor/
+/node_modules/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Scripts de inicialização e migração do banco
+/php/criar_tabela.php
+/php/criar_tabelas_cronograma.php
+/php/adicionar_prioridade.php
