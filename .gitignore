@@ -23,3 +23,5 @@ Thumbs.db
 /php/criar_tabela.php
 /php/criar_tabelas_cronograma.php
 /php/adicionar_prioridade.php
+# Script temporário de criação do banco de produção
+/php/criar_banco_producao.php
